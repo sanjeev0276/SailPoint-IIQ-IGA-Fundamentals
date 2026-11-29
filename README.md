@@ -31,10 +31,10 @@
 * **Every access decision is provable(Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
 ---
 ## Key Skills Demonstrated
-* Identity Foundation, SailPoint IdentityIQ (IIQ), Identity Governance
-* RBAC and Entitlements, HR-Source, Delimited File Connector, HR_Feed.csv
-* SoD and Policy Violations, Policy Violations, Remediation
-* Access Certification and Requests, Joiner-Mover-Leaver (JML)
+* Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
+* RBAC & Entitlements, HR-Source, Delimited File Connector, HR_Feed.csv, Roles
+* SoD & Policy Violations, Policy Violations, Remediation
+* Access Certification & Requests, Joiner-Mover-Leaver (JML)
   
 ## Technologies Used
 | Category | Technologies |
