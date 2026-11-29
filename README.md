@@ -161,20 +161,19 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 ![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture-Diagram.png)
 
 * **Identity-Warehouse-Managers:**  
-  ![Identity-Warehouse-Managers](Lab%204%20-%20JML%20Lifecycle/Screenshots/Identity-Warehouse-Managers.png)  
+  ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
 
 * **Certification-Campaign:**  
- ![Certification-Campaign](Lab%204%20-%20JML%20Lifecycle/Screenshots/Certification-Campaign.png)  
+ ![Certification-Campaign](Lab04-Access-Certification-And-Requests/Screenshots/Certification-Campaign.png)  
 
 * **Manager-Decision:**  
-  ![Manager-Decision](Lab%204%20-%20JML%20Lifecycle/Screenshots/Manager-Decision.png)
+  ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)
   
 * **Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements:**  
-  ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab%204%20-%20JML%20Lifecycle/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
+  ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab04-Access-Certification-And-Requests/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
 
 * **Access-Request-Approved:**  
-  ![Access-Request-Approved](Lab%204%20-%20JML%20Lifecycle/Screenshots/Access-Request-Approved.png)
-
+  ![Access-Request-Approved](Lab04-Access-Certification-And-Requests/Screenshots/Access-Request-Approved.png)
 
 </details>
 
