@@ -22,7 +22,7 @@
 | **Lab 3** | ⚖️ SoD and Policy Violations | Completed | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
-## Executive Summary and Business Impact
+## 📈 Executive Summary and Business Impact
 
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
@@ -30,13 +30,13 @@
 * **Fraud risk is caught and fixed(Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
 * **Every recorded access decision is traceable(Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
 ---
-## Key Skills Demonstrated
+## 🛠️ Key Skills Demonstrated
 * Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
 * RBAC & Entitlements, HR-Source, Delimited File Connector, HR_Feed.csv, Roles
 * SoD & Policy Violations, Remediation
 * Access Certification & Requests, Joiner-Mover-Leaver (JML)
   
-## Technologies Used
+## 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
 | IGA Platform | SailPoint IdentityIQ (IIQ) |
@@ -45,7 +45,7 @@
 | Governance | SoD Policy, Access Certification |
 | Lifecycle | Joiner-Mover-Leaver (JML) |
 
-## Detailed Lab Implementations and Visual Proof
+## 🔍 Detailed Lab Implementations and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
 ### Lab 1: Identity Foundation
 **Key Learnings and Takeaways:**
