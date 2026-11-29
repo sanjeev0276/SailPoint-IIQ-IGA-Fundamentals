@@ -11,10 +11,8 @@
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
 **Target Roles:** IAM Engineer / Identity Engineer / SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
-**Environment:** SailPoint IIQ, GitHub, CSV File, Excel 
-**NOTE:** Original project. Fictional test data. Not affiliated with SailPoint. Built for learning.
-
-## 4 Labs Architecture Overview
+**Environment:** SailPoint IIQ, GitHub, CSV File, Excel
+## 4 Labs Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
 
 ## Quick Navigation and Lab Execution Status
