@@ -54,7 +54,7 @@
 * Mover/Leaver start In HR: Ravi moved Finance → IT in HR, IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated.
    But IIQ still said Account = Active. Why? HR Status and Account Status are 2 different things. Turning off the account happens in Lab 04.   
 <details>
-<summary>🎦 <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 <br>
  
  #### Architecture Diagram
@@ -91,7 +91,7 @@
 You also have to remove Finance-Base. If you skip the removal, he keeps old access he no longer needs — and that's exactly how SoD violations and audit findings happen.
 
 <details>
-<summary>🎦 <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -123,7 +123,7 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 * Find it, fix it, prove it: SoD sets the rule. The violation proves the rule works. Removing the extra access and getting a clean re-check closes the loop.
 
 <details>
-<summary>🎦 <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -156,7 +156,7 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 * Access should be asked for, not assumed: Asha didn’t just get Finance-Reports-Read. She asked for it, her manager approved it, then it was granted. That one paper trail — who asked, who approved, when — is what auditors love.
 
 <details>
-<summary>🎦 <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
 
 <br>
 
