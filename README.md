@@ -183,3 +183,8 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
+## Project Background
+
+An independently designed, hands-on SailPoint IdentityIQ (IIQ) IGA project demonstrating practical identity governance through fictional business scenarios, simulated data, and four hands-on labs.
+
+Built in a personal lab environment for educational and portfolio purposes, not production deployment.
