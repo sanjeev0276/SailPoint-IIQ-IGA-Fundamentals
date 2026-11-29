@@ -183,6 +183,19 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
+## Project Metrics
+
+| Metric | Count |
+| --- | --- |
+| Identities Managed | 4 |
+| Roles Created | 2 |
+| Entitlements Created | 5+ |
+| SoD Policies | 1 |
+| Violations Found | 1 |
+| Violations Remediated | 1 |
+| Certification Campaigns | 1 |
+| Access Requests Approved | 1 |
+
 ## Project Background
 
 An independently designed, hands-on SailPoint IdentityIQ (IIQ) IGA project demonstrating practical identity governance through fictional business scenarios, simulated data, and four hands-on labs.
