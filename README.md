@@ -25,7 +25,7 @@
 ## Executive Summary and Business Impact
 
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
-* **Movers get the right access automatically(Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
+* **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
 * **Leavers lose access fast(Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
 * **Fraud risk is caught and fixed(Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
 * **Every access decision is provable(Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
@@ -120,7 +120,7 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 **Key Learnings and Takeaways:**
 * Don't let one person do both jobs: Asha could make a payment and approve it herself. That's how fraud happens. SoD says no.
 * A violation is a warning, not just an error: When the policy check found Asha, it was not punishing her. It was flagging a risky setup before it turned into real fraud. Violations show where to look.
-* Find it, fix it, prove it: SoD sets the rule. The violation proves the rule works. Removing the extra access and getting a clean re-check closes the loop..
+* Find it, fix it, prove it: SoD sets the rule. The violation proves the rule works. Removing the extra access and getting a clean re-check closes the loop.
 
 <details>
 <summary>📸 <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
