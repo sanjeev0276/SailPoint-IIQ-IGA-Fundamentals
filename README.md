@@ -17,8 +17,8 @@
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab 1** | 🆔 Identity Foundation | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
-| **Lab 2** | 🗂️ RBAC and Entitlements | Completed | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
+| **Lab 1** | 👥 Identity Foundation | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
+| **Lab 2** | 🔑 RBAC and Entitlements | Completed | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | ⚖️ SoD and Policy Violations | Completed | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
@@ -26,9 +26,9 @@
 
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
-* **Leavers lose access fast(Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
-* **Fraud risk is caught and fixed(Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
-* **Every recorded access decision is traceable(Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
+* **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
+* **Fraud risk is caught and fixed (Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
+* **Every recorded access decision is traceable (Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
 ---
 ## 🛠️ Key Skills Demonstrated
 * Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
@@ -85,8 +85,8 @@
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### Lab 2: RBAC and Entitlements
 **Key Learnings and Takeaways:**
-* A Role is a bundle, not a single permission: An entitlement is one access — like one group or one app. A Role groups those entitlements together.Instead of granting 3 separate items, you grant 1 Role and the user gets all 3.
-* Assign access by Department, not by individual: In a real company you can't manage people one by one.So you make a rule: Finance gets Finance-Base, IT gets IT-Base. When a new person joins, their department decides their access for them. It scales.
+* A Role is a bundle, not a single permission: An entitlement is one access — like one group or one app. A Role groups those entitlements together. Instead of granting 3 separate items, you grant 1 Role and the user gets all 3.
+* Assign access by Department, not by individual: In a real company you can't manage people one by one. So you make a rule: Finance gets Finance-Base, IT gets IT-Base. When a new person joins, their department decides their access for them. It scales.
 * A move is two actions, not one: When Ravi moved from Finance to IT, giving him IT-Base was only half the job.
 You also have to remove Finance-Base. If you skip the removal, he keeps old access he no longer needs — and that's exactly how SoD violations and audit findings happen.
 
@@ -151,7 +151,7 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 **Key Learnings and Takeaways:**
 * A review is just a check-up: Every few months, a manager looks at who has what access and asks: “Do they still need this?”
 If yes — approve. If no — revoke. Simple as that.
-*Leavers must lose access fast: The Contractor was already terminated in Lab 1, but still had IT access left.
+* Leavers must lose access fast: The Contractor was already terminated in Lab 1, but still had IT access left.
 The review caught it, and we revoked it. If no one checks, old access just sits there — and that’s how breaches happen.
 * Access should be asked for, not assumed: Asha didn’t just get Finance-Reports-Read. She asked for it, her manager approved it, then it was granted. That one paper trail — who asked, who approved, when — is what auditors love.
 
@@ -200,8 +200,8 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 |------|------|
 | 👥 Lab 1 | HR Authoritative Source |
 | 🔑 Lab 2 | Birthright Access |
-| 🛡️ Lab 3 | Compliance Controls |
-| ✅ Lab 4 | Quarterly Access Reviews |
+| ⚖️ Lab 3 | Compliance Controls |
+| ✍️ Lab 4 | Quarterly Access Reviews |
 
 ## 🔜 What's Next
 
