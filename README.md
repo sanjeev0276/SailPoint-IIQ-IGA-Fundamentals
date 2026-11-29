@@ -26,7 +26,6 @@
 | **Lab 4** | Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
 ## Executive Summary and Business Impact
-Implemented an end-to-end IAM environment using Okta, RBAC, SAML 2.0 federation, Adaptive MFA, and automated Joiner-Mover-Leaver lifecycle with access governance across five hands-on labs.
 
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
 * **Movers get the right access automatically(Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
