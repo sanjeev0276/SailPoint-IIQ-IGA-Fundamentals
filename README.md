@@ -145,7 +145,6 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 
 <a id="lab-4-JML-Lifecycle"></a>
 ### Lab 4: Access Certification and Requests
-
 **Key Learnings and Takeaways:**
 * A review is just a check-up: Every few months, a manager looks at who has what access and asks: “Do they still need this?”
 If yes — approve. If no — revoke. Simple as that.
@@ -159,16 +158,22 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture_Diagram.png)
+![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture-Diagram.png)
 
-* **Daniel Reed Joiner Finance:**  
-  ![Daniel_Reed_Joiner_Finance](Lab%204%20-%20JML%20Lifecycle/Screenshots/Daniel_Reed_Joiner_Finance.png)  
+* **Identity-Warehouse-Managers:**  
+  ![Identity-Warehouse-Managers](Lab%204%20-%20JML%20Lifecycle/Screenshots/Identity-Warehouse-Managers.png)  
 
-* **Daniel Reed Mover HR:**  
- ![Daniel_Reed_Mover_HR](Lab%204%20-%20JML%20Lifecycle/Screenshots/Daniel_Reed_Mover_HR.png)  
+* **Certification-Campaign:**  
+ ![Certification-Campaign](Lab%204%20-%20JML%20Lifecycle/Screenshots/Certification-Campaign.png)  
 
-* **Daniel Reed Leaver Deactivated:**  
-  ![Daniel_Reed_Leaver_Deactivated](Lab%204%20-%20JML%20Lifecycle/Screenshots/Daniel_Reed_Leaver_Deactivated.png)  
+* **Manager-Decision:**  
+  ![Manager-Decision](Lab%204%20-%20JML%20Lifecycle/Screenshots/Manager-Decision.png)
+  
+* **Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements:**  
+  ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab%204%20-%20JML%20Lifecycle/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
+
+* **Access-Request-Approved:**  
+  ![Access-Request-Approved](Lab%204%20-%20JML%20Lifecycle/Screenshots/Access-Request-Approved.png)
 
 
 </details>
