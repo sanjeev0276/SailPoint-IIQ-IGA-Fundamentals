@@ -23,7 +23,7 @@
 | **Lab 1** | Identity Foundation | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
 | **Lab 2** | RBAC and Entitlements | Completed | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | SoD and Policy Violations | Completed | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
-| **Lab 4** | JML Lifecycle | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
+| **Lab 4** | Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
 ## Executive Summary and Business Impact
 Implemented an end-to-end IAM environment using Okta, RBAC, SAML 2.0 federation, Adaptive MFA, and automated Joiner-Mover-Leaver lifecycle with access governance across five hands-on labs.
@@ -35,8 +35,8 @@ Implemented an end-to-end IAM environment using Okta, RBAC, SAML 2.0 federation,
 * Identity Foundation
 * RBAC and Entitlements
 * SoD and Policy Violations
-* JML Lifecycle
-* Access Governance  
+* Access Certification and Requests
+  
 ## Technologies Used
 | Category | Technologies |
 |-----------|-------------|
@@ -144,12 +144,14 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 <a id="lab-4-JML-Lifecycle"></a>
-### Lab 4: JML Lifecycle
+### Lab 4: Access Certification and Requests
 
 **Key Learnings and Takeaways:**
-* Group Rules automate JML: Department = Finance → Rule If Finance Then Finance-Team auto-assigns group and app. No manual work. This lab simulates an HR-driven identity lifecycle using Okta profile attributes and group rules. A real implementation would integrate an authoritative HR system.
-* Mover removes old access: Changed Department Finance→HR → Finance-Team auto-removed, HR-Team auto-added. Old app revoked, new app granted. Prevents extra access.
-* Leaver removes apps, keeps groups for audit: Deactivate = No apps assigned. HR-Team stays in Groups tab for audit history. Real flow: Deactivate now, Delete after 30 days.
+* A review is just a check-up: Every few months, a manager looks at who has what access and asks: “Do they still need this?”
+If yes — approve. If no — revoke. Simple as that.
+*Leavers must lose access fast: The Contractor was already terminated in Lab 1, but still had IT access left.
+The review caught it, and we revoked it. If no one checks, old access just sits there — and that’s how breaches happen.
+* Access should be asked for, not assumed: Asha didn’t just get Finance-Reports-Read. She asked for it, her manager approved it, then it was granted. That one paper trail — who asked, who approved, when — is what auditors love.
 
 <details>
 <summary>📸 <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
@@ -157,9 +159,8 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab%204%20-%20JML%20Lifecycle/Screenshots/Architecture_Diagram.png)
+![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture_Diagram.png)
 
-#### JML Lifecycle Proof
 * **Daniel Reed Joiner Finance:**  
   ![Daniel_Reed_Joiner_Finance](Lab%204%20-%20JML%20Lifecycle/Screenshots/Daniel_Reed_Joiner_Finance.png)  
 
