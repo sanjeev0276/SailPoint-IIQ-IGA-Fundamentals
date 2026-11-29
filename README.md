@@ -15,7 +15,7 @@
 **NOTE:** Original project. Fictional test data. Not affiliated with SailPoint. Built for learning.
 
 ## 4 Labs Architecture Overview
- ![Architecture_Overview](Overall-Architecture-Diagram.png)
+ ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
 
 ## Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
