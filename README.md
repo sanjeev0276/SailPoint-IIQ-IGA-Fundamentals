@@ -40,8 +40,12 @@ Implemented an end-to-end IAM environment using Okta, RBAC, SAML 2.0 federation,
 ## Technologies Used
 | Category | Technologies |
 |-----------|-------------|
-| Identity Platform | Okta Workforce Identity Cloud |
-| Authentication | MFA, Okta Verify |
+| IGA Platform | SailPoint IdentityIQ (IIQ) |
+| Identity Source | HR-Source, Delimited File Connector, HR_Feed.csv |
+| Access Model | RBAC, Roles, Entitlements |
+| Governance | SoD Policy, Access Certification |
+| Lifecycle | Joiner-Mover-Leaver (JML) |
+
 ## Detailed Lab Implementations and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
 ### Lab 1: Identity Foundation
