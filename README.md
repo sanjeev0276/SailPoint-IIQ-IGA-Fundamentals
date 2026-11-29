@@ -203,6 +203,12 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 | 🛡️ Lab 3 | Compliance Controls |
 | ✅ Lab 4 | Quarterly Access Reviews |
 
+## 🔜 What's Next
+
+**End-to-End IAM Lifecycle** *(Original Project)*
+🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
+> Currently in progress · Target completion: Dec 2026
+
 ## Project Background
 
 An independently designed, hands-on SailPoint IdentityIQ (IIQ) IGA project demonstrating practical identity governance through fictional business scenarios, simulated data, and four hands-on labs.
