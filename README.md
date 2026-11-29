@@ -12,6 +12,7 @@
 **Target Roles:** IAM Engineer / Identity Engineer / SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
 **Environment:** SailPoint IIQ, GitHub, CSV File, Excel 
+**NOTE:** Original project. Fictional test data. Not affiliated with SailPoint. Built for learning.
 
 ## 4 Labs Architecture Overview
  ![Architecture_Overview](Overall-Architecture-Diagram.png)
