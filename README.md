@@ -13,7 +13,7 @@
 **Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. Not affiliation.</i></small>
 ## 4 Labs Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V3.png)
-## Quick Navigation and Lab Execution Status
+## 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
