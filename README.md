@@ -196,7 +196,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to prove the full IGA 
 | Certification Campaigns | 1 |
 | Access Requests Approved | 1 |
 
-## Real-World Enterprise Mapping
+## 🏢 Real-World Enterprise Mapping
 | Lab | Enterprise Use Case |
 |------|------|
 | 👥 Lab 1 | HR Authoritative Source |
