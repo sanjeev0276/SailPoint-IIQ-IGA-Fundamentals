@@ -183,7 +183,7 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-## Project Metrics
+## 📊 Project Metrics
 | Metric | Count |
 | --- | --- |
 | Identities Managed | 4 |
