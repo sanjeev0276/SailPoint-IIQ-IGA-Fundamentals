@@ -28,12 +28,12 @@
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
 * **Leavers lose access fast(Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
 * **Fraud risk is caught and fixed(Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
-* **Every access decision is provable(Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
+* **Every recorded access decision is traceable(Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Audit-ready.
 ---
 ## Key Skills Demonstrated
 * Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
 * RBAC & Entitlements, HR-Source, Delimited File Connector, HR_Feed.csv, Roles
-* SoD & Policy Violations, Policy Violations, Remediation
+* SoD & Policy Violations, Remediation
 * Access Certification & Requests, Joiner-Mover-Leaver (JML)
   
 ## Technologies Used
@@ -184,7 +184,6 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 ## Project Metrics
-
 | Metric | Count |
 | --- | --- |
 | Identities Managed | 4 |
@@ -195,6 +194,14 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 | Violations Remediated | 1 |
 | Certification Campaigns | 1 |
 | Access Requests Approved | 1 |
+
+## Real-World Enterprise Mapping
+| Lab | Enterprise Use Case |
+|------|------|
+| 👥 Lab 1 | HR Authoritative Source |
+| 🔑 Lab 2 | Birthright Access |
+| 🛡️ Lab 3 | Compliance Controls |
+| ✅ Lab 4 | Quarterly Access Reviews |
 
 ## Project Background
 
