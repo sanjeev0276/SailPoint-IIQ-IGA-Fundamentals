@@ -184,6 +184,7 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 ## 📊 Project Metrics
+Scope: Lab-scale demo with 4 fictional identities - built to prove the full IGA lifecycle, not production scale.
 | Metric | Count |
 | --- | --- |
 | Identities Managed | 4 |
