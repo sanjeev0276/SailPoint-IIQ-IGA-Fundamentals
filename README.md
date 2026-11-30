@@ -9,8 +9,9 @@
 **Target Roles:** IAM/IGA Engineer / Identity Engineer / SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
 **Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. No affiliation.</i></small>
-###  🗺️ 4 Labs Architecture Overview 
+### 🗺️ 4 Labs Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V3.png)
+ 
 ### 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
@@ -21,7 +22,6 @@
 | **Lab 4** | ✍️ Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
 ### 📈 Executive Summary and Business Impact
-
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
 * **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
@@ -181,7 +181,7 @@ The review caught it, and we revoked it. If no one checks, old access just sits 
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-## 📊 Project Metrics
+### 📊 Project Metrics
 Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the full IGA lifecycle, not production scale.
 | Metric | Count |
 | --- | --- |
@@ -194,7 +194,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 | Certification Campaigns | 1 |
 | Access Requests Approved | 1 |
 
-## 🏢 Real-World Enterprise Mapping
+### 🏢 Real-World Enterprise Mapping
 | Lab | Enterprise Use Case |
 |------|------|
 | 👥 Lab 1 | HR Authoritative Source |
@@ -202,13 +202,13 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 | ⚖️ Lab 3 | Compliance Controls |
 | ✍️ Lab 4 | Quarterly Access Reviews |
 
-## 🔜 What's Next
+### 🔜 What's Next
 
 **End-to-End IAM Lifecycle** *(Original Project)*
 🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
 > Currently in progress· Target completion: Dec 2026
 
-## 📖 Project Background
+### 📖 Project Background
 
 An independently designed, hands-on SailPoint IdentityIQ (IIQ) IGA project demonstrating practical identity governance through fictional business scenarios, simulated data, and four hands-on labs.
 
