@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/sanjeev-shrestha-iam/)
 [![Excel](https://img.shields.io/badge/Microsoft%20Excel-CSV-4CAF50?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
-**Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
+**Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies. <small><i>Personal Lab</i></small>)  
 **Target Roles:** IAM/IGA Engineer / Identity Engineer / SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
 **Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. Not affiliation.</i></small>
