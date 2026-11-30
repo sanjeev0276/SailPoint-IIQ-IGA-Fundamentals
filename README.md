@@ -7,10 +7,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/sanjeev-shrestha-iam/)
 [![Excel](https://img.shields.io/badge/Microsoft%20Excel-CSV-4CAF50?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
-**Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies. <small><i>Personal Lab</i></small>)  
+**Author:** Sanjeev Shrestha| U.S. Citizen | Dallas–Fort Worth Area, TX (Shrestha Technologies. <small><i>Personal Lab</i></small>)  
 **Target Roles:** IAM/IGA Engineer / Identity Engineer / SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
-**Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. Not affiliation.</i></small>
+**Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. No affiliation.</i></small>
 ## 4 Labs Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V3.png)
 ## 🧭 Quick Navigation and Lab Execution Status
@@ -28,7 +28,7 @@
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
 * **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
 * **Fraud risk is caught and fixed (Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
-* **Every recorded access decision is traceable (Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Provides traceable evidence of recorded access reviews, approvals, and revocations. 
+* * **Every recorded access decision is traceable (Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Provides traceable evidence of recorded access reviews, approvals, and revocations. 
 ---
 ## 🛠️ Key Skills Demonstrated
 * Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
@@ -51,7 +51,7 @@
 **Key Learnings and Takeaways:**
 * HR Is the Authoritative Source: IIQ does not invent identity data — it reflects HR truth. Every test in this lab started with a change in `HR_Feed.csv`, not a manual edit in IIQ. If HR is wrong, IIQ is wrong.
 * Correlation with EmployeeID prevents duplicates: Using `EmployeeID` as the Identity + Correlation key ensures one person = one Identity Cube, even when department, title, or email changes. Without it, a Mover becomes two people in IIQ.
-* Mover/Leaver start In HR: Ravi moved Finance → IT in HR, IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated.
+* Mover/Leaver start in HR: Ravi moved Finance → IT in HR, IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated.
    But IIQ still said Account = Active. Why? HR Status and Account Status are 2 different things. Turning off the account happens in Lab 04.   
 <details>
 <summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
@@ -208,7 +208,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 
 **End-to-End IAM Lifecycle** *(Original Project)*
 🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
-> Currently in progress · Target completion: Dec 2026
+> Currently in progress· Target completion: Dec 2026
 
 ## 📖 Project Background
 
