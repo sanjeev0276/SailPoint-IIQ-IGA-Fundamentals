@@ -1,17 +1,15 @@
 ## SailPoint-IIQ IGA Fundamentals Project    
-[![SailPoint](https://img.shields.io/badge/SailPoint-IdentityIQ-0033A0?style=for-the-badge)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![IGA](https://img.shields.io/badge/IGA-Identity%20Governance-0A2A5A?style=for-the-badge)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![JML](https://img.shields.io/badge/JML-Joiner%20Mover%20Leaver-1A5D1A?style=for-the-badge)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![Status](https://img.shields.io/badge/Project-Completed-green?style=for-the-badge)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-9B2C48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/sanjeev-shrestha-iam/)
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-CSV-4CAF50?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![SailPoint](https://img.shields.io/badge/SailPoint-IdentityIQ-0033A0?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![IGA](https://img.shields.io/badge/IGA-Governance-0A2A5A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![JML](https://img.shields.io/badge/JML-Lifecycle-1A5D1A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![RBAC](https://img.shields.io/badge/RBAC-Entitlements-2E86C1?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![Certification](https://img.shields.io/badge/Access-Certification-6C3483?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
 **Author:** Sanjeev Shrestha| U.S. Citizen | Dallas–Fort Worth Area, TX (Shrestha Technologies. <small><i>Personal Lab</i></small>)  
 **Target Roles:** IAM/IGA Engineer / Identity Engineer / SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
 **Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. No affiliation.</i></small>
-### 4 Labs Architecture Overview 
+###  🗺️ 4 Labs Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V3.png)
 ### 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
