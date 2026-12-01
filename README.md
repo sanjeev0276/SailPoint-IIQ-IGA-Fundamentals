@@ -206,7 +206,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 
 **End-to-End IAM Lifecycle** *(Original Project)*
 🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
-> Currently in progress· Target completion: Dec 2026
+> Currently in progress· Target completion: December last week 2026
 
 ### 📖 Project Background
 
