@@ -208,7 +208,9 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
 > Currently in progress· Target completion: December last week 2026
 
+---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+
 
 ### 📖 Project Background
 
