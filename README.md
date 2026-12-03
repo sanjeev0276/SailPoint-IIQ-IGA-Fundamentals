@@ -6,7 +6,7 @@
 [![Certification](https://img.shields.io/badge/Access-Certification-6C3483?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
 **Author:** Sanjeev Shrestha| U.S. Citizen | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM/IGA Engineer / Identity Engineer / SailPoint Engineer (2027)  
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SailPoint Identity Security Engineer  
 **Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. No affiliation.</i></small>
 ### 🗺️ Overall Architecture Overview 
