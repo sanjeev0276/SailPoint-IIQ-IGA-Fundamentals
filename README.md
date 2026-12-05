@@ -142,12 +142,9 @@
 <a id="lab-4-JML-Lifecycle"></a>
 ### Lab 4: Access Certification and Requests
 **Key Learnings and Takeaways:**
-* A review is just a check-up: Every few months, a manager looks at who has what access and asks: “Do they still need this?”
-If yes — approve. If no — revoke. Simple as that.
-* Leavers must lose access fast: The Contractor was already terminated in Lab 1, but still had IT access left.
-The review caught it, and we revoked it. If no one checks, old access just sits there — and that’s how breaches happen.
-* Access should be asked for, not assumed: Asha didn’t just get Finance-Reports-Read. She asked for it, her manager approved it, then it was granted. That one paper trail — who asked, who approved, when — is what auditors love.
-
+* A review is a check-up. Every few months, manager asks: "Do they still need this?" Yes — approve. No — revoke.
+* Leavers must lose access fast. Contractor was terminated but still had IT access. Review caught it, we revoked it. Old access left alone = breach.
+* Access should be asked for, not assumed. Asha asked for Finance-Reports-Read, manager approved, then it was granted. Who asked, who approved, when — that's what auditors love.
 <details>
 <summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
 
@@ -196,8 +193,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 
 ### 🔜 What's Next
 **End-to-End IAM Lifecycle** *(Original Project)*
-🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
+🔁 Connecting HR → AD → Entra ID → Okta → SailPoint. One end-to-end lifecycle — from onboarding to certification, audit, and failure testing.
 > In progress· Target completion: December last week 2026
-
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
