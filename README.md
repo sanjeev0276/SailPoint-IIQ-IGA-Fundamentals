@@ -108,7 +108,7 @@
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
 ### Lab 3: SoD and Policy Violations
 **Key Learnings and Takeaways:**
@@ -137,7 +137,7 @@
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-JML-Lifecycle"></a>
 ### Lab 4: Access Certification and Requests
@@ -167,11 +167,10 @@
 
 * **Access-Request-Approved:**  
   ![Access-Request-Approved](Lab04-Access-Certification-And-Requests/Screenshots/Access-Request-Approved.png)
-
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ### 📊 Project Metrics
 **Scope:**  Lab demo with 4 fictional identities.Built to show full IGA lifecycle, not production scale.
