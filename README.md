@@ -193,7 +193,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 
 ### 🔜 What's Next
 **End-to-End IAM Lifecycle** *(Original Project)*<br>
-🔁 Connecting HR → AD → Entra ID → Okta → SailPoint. One end-to-end lifecycle — from onboarding to certification, audit, and failure testing.
+🔁 Connecting HR → AD → Entra ID → Okta → SailPoint. End-to-end lifecycle — from onboarding to certification, audit, & failure testing.
 > In progress· Target completion: December last week 2026
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
