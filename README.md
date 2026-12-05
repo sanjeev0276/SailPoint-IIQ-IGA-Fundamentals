@@ -192,7 +192,7 @@
 | ✍️ Lab 4 | Quarterly Access Reviews |
 
 ### 🔜 What's Next
-**End-to-End IAM Lifecycle** *(Original Project)*<br>
+**End-to-End IAM Lifecycle Project** *(Original)*<br>
 
 🔁 HR → AD → Entra ID → Okta → SailPoint. Full lifecycle — onboarding to certification, audit, and governance.<br>
  • In Progress · Target completion: Late December 2026.
