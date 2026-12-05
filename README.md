@@ -77,7 +77,7 @@
 </details>
 
 ---
-<p style="font-size: 25px;">
+<p style="font-size: 30px;">
 
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
