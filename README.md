@@ -26,7 +26,7 @@
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
 * **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
 * **Fraud risk is caught and fixed (Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
-* **Every recorded access decision is traceable (Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Provides traceable evidence of recorded access reviews, approvals, and revocations. 
+* **Every recorded access decision is traceable (Lab 4):** Managers reviewed access, approved or revoked it. Full history saved — who, what, when. 
 ---
 ### 🛠️ Key Skills Demonstrated
 * Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
