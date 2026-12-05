@@ -51,7 +51,7 @@
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
 * Ravi moved Finance → IT in HR, SailPoint IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated. But account still said Active. HR Status and Account Status are 2 different things. Turning off the account is Lab 04.   
 <details>
-<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<<summary><h3>🖼 <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></h3></summary>
 <br>
  
  #### Architecture Diagram
