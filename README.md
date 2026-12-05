@@ -82,11 +82,9 @@
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### Lab 2: RBAC and Entitlements
 **Key Learnings and Takeaways:**
-* A Role is a bundle, not a single permission: An entitlement is one access — like one group or one app. A Role groups those entitlements together. Instead of granting 3 separate items, you grant 1 Role and the user gets all 3.
-* Assign access by Department, not by individual: In a real company you can't manage people one by one. So you make a rule: Finance gets Finance-Base, IT gets IT-Base. When a new person joins, their department decides their access for them. It scales.
-* A move is two actions, not one: When Ravi moved from Finance to IT, giving him IT-Base was only half the job.
-You also have to remove Finance-Base. If you skip the removal, he keeps old access he no longer needs — and that's exactly how SoD violations and audit findings happen.
-
+* A Role is a bundle. One entitlement = one access. One Role = many entitlements. Grant 1 Role, get all 3.
+* Don't give access one by one. Make a rule: Finance gets Finance-Base, IT gets IT-Base. New person joins, their department decides their access. It scales.
+* A move is 2 actions, not 1. Ravi got IT-Base, but you must also remove Finance-Base. If you skip the removal, he keeps old access. That's how SoD violations happen.
 <details>
 <summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
 
