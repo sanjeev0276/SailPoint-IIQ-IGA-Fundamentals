@@ -193,7 +193,7 @@
 
 ### 🔜 What's Next
 **End-to-End IAM Lifecycle** *(Original Project)*<br>
-🔁 Connecting HR → AD → Entra ID → Okta → SailPoint. End-to-end lifecycle — from onboarding to certification, audit, & failure testing.
+🔁 Connecting HR → AD → Entra ID → Okta → SailPoint. Full lifecycle — onboarding to certification, audit, and governance.
 > In progress · Target completion: Late December 2026.
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
