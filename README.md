@@ -188,11 +188,8 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 | Identities Managed | 4 |
 | Roles Created | 2 |
 | Entitlements Created | 5+ |
-| SoD Policies | 1 |
-| Violations Found | 1 |
-| Violations Remediated | 1 |
-| Certification Campaigns | 1 |
-| Access Requests Approved | 1 |
+| SoD Violations Found | 1 |
+| Certification Completed | 1 |
 
 ### 🏢 Real-World Enterprise Mapping
 | Lab | Enterprise Use Case |
@@ -205,7 +202,7 @@ Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the ful
 ### 🔜 What's Next
 **End-to-End IAM Lifecycle** *(Original Project)*
 🔁 Connecting HR, Active Directory, Microsoft Entra ID, Okta, and SailPoint IIQ in a single end-to-end identity lifecycle — from onboarding through access certification, audit trail, and failure testing.
-> Currently in progress· Target completion: December last week 2026
+> In progress· Target completion: December last week 2026
 
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
