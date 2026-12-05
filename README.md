@@ -77,6 +77,8 @@
 </details>
 
 ---
+<p style="font-size: 20px;">
+
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 <a id="lab-2-SAML-SSO-Integration"></a>
