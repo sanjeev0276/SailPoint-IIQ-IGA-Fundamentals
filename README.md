@@ -16,10 +16,10 @@
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab 1** | 👥 Identity Foundation | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
-| **Lab 2** | 🔑 RBAC and Entitlements | Completed | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
-| **Lab 3** | ⚖️ SoD and Policy Violations | Completed | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
-| **Lab 4** | ✍️ Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
+| **Lab 1** | 👥 Identity Foundation | ✅ | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
+| **Lab 2** | 🔑 RBAC and Entitlements | ✅ | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
+| **Lab 3** | ⚖️ SoD and Policy Violations | ✅ | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
+| **Lab 4** | ✍️ Access Certification and Requests | ✅ | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
 ### 📈 Executive Summary and Business Impact
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
