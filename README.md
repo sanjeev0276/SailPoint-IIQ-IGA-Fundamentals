@@ -51,7 +51,7 @@
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
 * Ravi moved Finance → IT in HR, SailPoint IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated. But account still said Active. HR Status and Account Status are 2 different things. Turning off the account is Lab 04.   
 <details>
-<<summary><h3>🖼 <b>Click Here to View Diagrams and Screenshots >></b></h3></summary>
+<summary><big>🖼 <b>Click Here to View Lab 1 Diagrams and Screenshots ▶</b></big></summary>
 <br>
  
  #### Architecture Diagram
@@ -86,7 +86,7 @@
 * Don't give access one by one. Make a rule: Finance gets Finance-Base, IT gets IT-Base. New person joins, their department decides their access. It scales.
 * A move is 2 actions, not 1. Ravi got IT-Base, but you must also remove Finance-Base. If you skip the removal, he keeps old access. That's how SoD violations happen.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ▶</b></summary>
 
 <br>
 
@@ -116,7 +116,7 @@
 * A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
 * Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ▶</b></summary>
 
 <br>
 
@@ -146,7 +146,7 @@
 * Leavers must lose access fast. Contractor was terminated but still had IT access. Review caught it, we revoked it. Old access left alone = breach.
 * Access should be asked for, not assumed. Asha asked for Finance-Reports-Read, manager approved, then it was granted. Who asked, who approved, when — that's what auditors love.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ▶</b></summary>
 
 <br>
 
