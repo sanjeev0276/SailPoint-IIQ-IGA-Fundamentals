@@ -29,10 +29,10 @@
 * **Every recorded access decision is traceable (Lab 4):** Managers reviewed access, approved or revoked it. Full history saved — who, what, when. 
 ---
 ### 🛠️ Key Skills Demonstrated
-* Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
-* RBAC & Entitlements, HR-Source, Delimited File Connector, HR_Feed.csv, Roles
-* SoD & Policy Violations, Remediation
-* Access Certification & Requests, Joiner-Mover-Leaver (JML)
+* Identity Foundation , SailPoint IIQ , Identity Cube , Aggregation & Correlation
+* RBAC , Entitlements , HR Source , File Connector , Roles
+* SoD , Policy Violations , Remediation
+* Access Certification , Requests , JML Lifecycle
   
 ### 🧰 Technologies Used
 | Category | Technologies |
