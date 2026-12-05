@@ -12,7 +12,7 @@
 ### 🗺️ Overall Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V4.png)
  
-### 🧭 Quick Navigation and Lab Execution Status
+### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
 |  Lab    | Focus Area                                | Status | Jump to Lab                                                                  |
 |---------|-------------------------------------------|--------|------------------------------------------------------------------------------|
@@ -21,7 +21,7 @@
 |**Lab 3**| ⚖️ SoD and Policy Violations | ✅ | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
 |**Lab 4**| ✍️ Access Certification and Requests | ✅ | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
 ---
-### 📈 Executive Summary and Business Impact
+### 📈 Summary and Business Impact
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
 * **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
 * **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
@@ -43,7 +43,7 @@
 | Governance | SoD Policy, Access Certification |
 | Lifecycle | Joiner-Mover-Leaver (JML) |
 
-### 🔍 Detailed Lab Implementations and Visual Proof
+### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
 #### Lab 1: Identity Foundation
 **Key Learnings and Takeaways:**
