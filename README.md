@@ -77,9 +77,7 @@
 </details>
 
 ---
-<p style="font-size: 35px;">
-
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### Lab 2: RBAC and Entitlements
