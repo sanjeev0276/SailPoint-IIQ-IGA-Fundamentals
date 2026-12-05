@@ -174,7 +174,7 @@
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 ### 📊 Project Metrics
-Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the full IGA lifecycle, not production scale.
+**Scope:**  Lab demo with 4 fictional identities.Built to show full IGA lifecycle, not production scale.
 | Metric | Count |
 | --- | --- |
 | Identities Managed | 4 |
