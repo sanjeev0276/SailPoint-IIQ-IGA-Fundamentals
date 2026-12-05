@@ -47,7 +47,7 @@
 <a id="lab-1-RBAC-Model"></a>
 #### Lab 1: Identity Foundation
 **Key Learnings and Takeaways:**
-* HR Is the Authoritative Source: IIQ does not invent identity data — it reflects HR truth. Every test in this lab started with a change in `HR_Feed.csv`, not a manual edit in IIQ. If HR is wrong, IIQ is wrong.
+* HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
 * Correlation with EmployeeID prevents duplicates: Using `EmployeeID` as the Identity + Correlation key ensures one person = one Identity Cube, even when department, title, or email changes. Without it, a Mover becomes two people in IIQ.
 * Mover/Leaver start in HR: Ravi moved Finance → IT in HR, IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated.
    But IIQ still said Account = Active. Why? HR Status and Account Status are 2 different things. Turning off the account happens in Lab 04.   
