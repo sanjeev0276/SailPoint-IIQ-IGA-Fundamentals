@@ -111,12 +111,10 @@
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 <a id="lab-3-MFA-Policy"></a>
 ### Lab 3: SoD and Policy Violations
-
 **Key Learnings and Takeaways:**
-* Don't let one person do both jobs: Asha could make a payment and approve it herself. That's how fraud happens. SoD says no.
-* A violation is a warning, not just an error: When the policy check found Asha, it was not punishing her. It was flagging a risky setup before it turned into real fraud. Violations show where to look.
-* Find it, fix it, prove it: SoD sets the rule. The violation proves the rule works. Removing the extra access and getting a clean re-check closes the loop.
-
+* Don't let one person do both jobs. Asha could make a payment and approve it herself. That's fraud. SoD says no
+* A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
+* Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
 <details>
 <summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
 
