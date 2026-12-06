@@ -142,9 +142,9 @@
 <a id="lab-4-JML-Lifecycle"></a>
 ### Lab 4: Access Certification and Requests
 **Key Learnings and Takeaways:**
-* A review is a check-up. Every few months, manager asks: "Do they still need this?" Yes — approve. No — revoke.
-* Leavers must lose access fast. Contractor was terminated but still had IT access. Review caught it, we revoked it. Old access left alone = breach.
-* Access should be asked for, not assumed. Asha asked for Finance-Reports-Read, manager approved, then it was granted. Who asked, who approved, when — that's what auditors love.
+* A review is a check-up. Manager asks: Do they still need this? Yes — approve. No — revoke.
+* Leavers must lose access fast. Contractor terminated, had still IT access. Review caught it and Revoked it. Old access left alone is breach.
+* Access should be asked for. Asha asked for Finance-Reports-Read. Manager approved/granted it. Auditors check: who asked, approved, when.
 <details>
 <summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
 
