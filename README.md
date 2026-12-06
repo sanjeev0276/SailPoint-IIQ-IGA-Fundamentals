@@ -49,7 +49,7 @@
 **Key Learnings and Takeaways:**
 * HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
-* Ravi moved Finance → IT in HR, SailPoint IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated. But account still said Active. HR Status and Account Status are 2 different things. Turning off the account is Lab 04.   
+* Aggregation builds the Cube, it does not give access.Example (Lab 1) : Asha is Joiner Ready in IIQ, but she has no account yet.   
 <details>
 <summary><big>🖼 <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></big></summary>
 <br>
