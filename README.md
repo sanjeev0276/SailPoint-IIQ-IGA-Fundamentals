@@ -49,7 +49,7 @@
 **Key Learnings and Takeaways:**
 * HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
-* Aggregation builds the Cube, it does not give access.Example (Lab 1) : Asha is Joiner Ready in IIQ, but she has no account yet.   
+* Aggregation builds the Cube, it does not give access. Example: Asha is Joiner Ready in IIQ, but she has no account yet.   
 <details>
 <summary><big>🖼 <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></big></summary>
 <br>
@@ -82,9 +82,9 @@
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### Lab 2: RBAC and Entitlements
 **Key Learnings and Takeaways:**
-* A Role is a bundle. One entitlement = one access. One Role = many entitlements. Grant 1 Role, get all 3.
-* Don't give access one by one. Make a rule: Finance gets Finance-Base, IT gets IT-Base. New person joins, their department decides their access. It scales.
-* A move is 2 actions, not 1. Ravi got IT-Base, but you must also remove Finance-Base. If you skip the removal, he keeps old access. That's how SoD violations happen.
+* Role = Bundle. Give 1 Role, get all access inside.
+* Department decides access. Finance = Finance-Base. IT = IT-Base. That scales.
+* A move is 2 actions (Add, Remove).Ravi got IT-Base. He be removed from Finance-Base.If skipped removal, he keeps old access.
 <details>
 <summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
 
