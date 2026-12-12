@@ -86,7 +86,7 @@
 * Department decides access. Finance = Finance-Base. IT = IT-Base. That scales.
 * A move is 2 actions (Add, Remove).Ravi got IT-Base. He be removed from Finance-Base.If skipped removal, he keeps old access.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -116,8 +116,7 @@
 * A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
 * Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
-
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 <br>
 
 #### Architecture Diagram
@@ -146,7 +145,7 @@
 * Leavers must lose access fast. Contractor terminated, had still IT access. Review caught it and Revoked it. Old access left alone is breach.
 * Access should be asked for. Asha asked for Finance-Reports-Read. Manager approved/granted it. Auditors check: who asked, approved, when.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
