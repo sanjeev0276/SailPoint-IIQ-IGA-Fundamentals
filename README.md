@@ -51,7 +51,7 @@
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
 * Aggregation builds the Cube, it does not give access. Example: Asha is Joiner Ready in IIQ, but she has no account yet.   
 <details>
-<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
 <br>
  
  #### Architecture Diagram
@@ -116,7 +116,7 @@
 * A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
 * Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
 <details>
-<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
 <br>
 
 #### Architecture Diagram
@@ -145,7 +145,7 @@
 * Leavers must lose access fast. Contractor terminated, had still IT access. Review caught it and Revoked it. Old access left alone is breach.
 * Access should be asked for. Asha asked for Finance-Reports-Read. Manager approved/granted it. Auditors check: who asked, approved, when.
 <details>
-<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
