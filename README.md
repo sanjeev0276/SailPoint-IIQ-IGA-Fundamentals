@@ -51,7 +51,7 @@
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
 * Aggregation builds the Cube, it does not give access. Example: Asha is Joiner Ready in IIQ, but she has no account yet.   
 <details>
-<summary>🖼️ <strong>➡️ CLICK HERE TO VIEW LAB 2 DIAGRAMS AND SCREENSHOTS ⬅️</strong></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 <br>
  
  #### Architecture Diagram
