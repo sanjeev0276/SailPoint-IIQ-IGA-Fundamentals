@@ -116,7 +116,7 @@
 * A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
 * Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
 <details>
-<summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
+🔑 
 <br>
 
 #### Architecture Diagram
@@ -189,11 +189,5 @@
 | ⚖️ Lab 3 | Compliance Controls |
 | ✍️ Lab 4 | Quarterly Access Reviews |
 
-### 🔜 What's Next
-**End-to-End IAM Lifecycle Project** *(Original)*<br>
-
-🔁 HR → AD → Entra ID → Okta → SailPoint. Full lifecycle — onboarding to certification, audit, and governance.<br>
- • In Progress · Target completion: Late December 2026.
- 
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
