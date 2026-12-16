@@ -41,7 +41,7 @@
 | Identity Source | HR system via Delimited File Connector (HR_Feed.csv) |
 | Access Model | RBAC, Roles, Entitlements |
 | Governance | SoD Policy, Access Certification |
-| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
