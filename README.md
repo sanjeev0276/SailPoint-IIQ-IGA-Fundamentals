@@ -5,7 +5,7 @@
 [![RBAC](https://img.shields.io/badge/RBAC-Entitlements-2E86C1?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 [![Certification](https://img.shields.io/badge/Access-Certification-6C3483?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
-**• Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies)  
+**• Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies) | Original 
 **• Target Roles:** IAM/IGA Engineer | Identity Engineer | SailPoint Engineer <br>
 **• Environment:** SailPoint IIQ, GitHub, CSV File | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
