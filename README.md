@@ -41,7 +41,7 @@
 | Identity Source | HR-Source, Delimited File Connector, HR_Feed.csv |
 | Access Model | RBAC, Roles, Entitlements |
 | Governance | SoD Policy, Access Certification |
-| Lifecycle | Joiner-Mover-Leaver (JML) |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok |
 
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
