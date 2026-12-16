@@ -38,7 +38,7 @@
 | Category | Technologies |
 |-----------|-------------|
 | IGA Platform | SailPoint IdentityIQ (IIQ) |
-| Identity Source | HR-Source, Delimited File Connector, HR_Feed.csv |
+| Identity Source | HR system via Delimited File Connector (HR_Feed.csv) |
 | Access Model | RBAC, Roles, Entitlements |
 | Governance | SoD Policy, Access Certification |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok |
