@@ -116,7 +116,8 @@
 * A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
 * Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
 <details>
-🔑 
+<summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
+
 <br>
 
 #### Architecture Diagram
