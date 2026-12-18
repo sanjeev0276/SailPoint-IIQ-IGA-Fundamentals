@@ -6,7 +6,7 @@
 [![Certification](https://img.shields.io/badge/Access-Certification-6C3483?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
-**• Target Roles:** IAM/IGA Engineer | SailPoint Engineer | Okta Engineer | Entra ID Engineer <br>
+**• Target Roles:** IAM/IGA Engineer | Entra ID • Okta • SailPoint • Active Directory | Engineer <br>
 **• Environment:** SailPoint IIQ, GitHub, CSV File | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
