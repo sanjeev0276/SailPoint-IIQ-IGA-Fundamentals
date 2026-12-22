@@ -44,9 +44,8 @@
 | Governance | SoD Policy, Access Certification |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
-### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
-### Lab 1: Identity Foundation
+### 🔍 Lab 1: Identity Foundation
 **🔑 Key Learnings and Takeaways:**
 * HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
@@ -81,7 +80,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-SAML-SSO-Integration"></a>
-### Lab 2: RBAC and Entitlements
+### 🔍 Lab 2: RBAC and Entitlements
 **🔑 Key Learnings and Takeaways:**
 * Role = Bundle. Give 1 Role, get all access inside.
 * Department decides access. Finance = Finance-Base. IT = IT-Base. That scales.
@@ -111,7 +110,7 @@
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
-### Lab 3: SoD and Policy Violations
+### 🔍 Lab 3: SoD and Policy Violations
 **🔑 Key Learnings and Takeaways:**
 * Don't let one person do both jobs. Asha could make a payment and approve it herself. That's fraud. SoD says no
 * A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
@@ -141,7 +140,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-JML-Lifecycle"></a>
-### Lab 4: Access Certification and Requests
+### 🔍 Lab 4: Access Certification and Requests
 **🔑 Key Learnings and Takeaways:**
 * A review is a check-up. Manager asks: Do they still need this? Yes — approve. No — revoke.
 * Leavers must lose access fast. Contractor terminated, had still IT access. Review caught it and Revoked it. Old access left alone is breach.
